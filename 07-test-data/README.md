@@ -10,24 +10,10 @@ The dataset includes intentionally invalid records designed to test how an appli
 
 ## Project Deliverables
 
-- AI-generated synthetic learner dataset.
-- Synthetic test data generation instructions.
+- **[AI Generated Synthetic Test Data.xlsx](AI%20Generated%20Synthetic%20Test%20Data.xlsx)** — Structured Excel dataset containing valid and intentionally invalid learner records.
+- **[Synthetic data set instructions + synthetic data set.md](Synthetic%20data%20set%20instructions%20%2B%20synthetic%20data%20set.md)** — Documentation outlining the synthetic data generation instructions, dataset schema, and data quality requirements.
 
-## Testing Objectives
+## Data Preparation and Validation
 
-- Validate data against a predefined schema.
-- Verify data quality and formatting requirements.
-- Support positive and negative testing scenarios.
-- Test bulk-import validation requirements.
-- Generate realistic test data without exposing personal information.
-
-## Tools and Skills
-
-- Microsoft Copilot
-- Microsoft Excel
-- Generative AI
-- Synthetic test data generation
-- CSV data formatting
-- Data validation
-- Negative testing
-- Test data preparation and management
+- Generated synthetic learner records using Microsoft Copilot.
+- Imported raw CSV data into Microsoft Excel.
