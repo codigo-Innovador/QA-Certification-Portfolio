@@ -15,6 +15,19 @@ Current test coverage includes:
 - Element identification using locators
 - Assertions to verify expected application behavior
 
+## AI-Assisted Testing Projects
+
+### AI-Assisted End-of-Day QA Reporting
+
+Demonstrates how Microsoft Copilot can streamline QA reporting by analyzing test execution data and application error logs.
+
+Project deliverables include:
+
+- End-of-Day QA Report
+- AI-Assisted QA Reporting Guide containing source data, error logs, the actual AI prompt, and step-by-step instructions for reproducing the reporting workflow.
+
+[View AI-Assisted QA Reporting Project](./ai-assisted-qa-reporting/)
+
 ## Tools and Technologies
 
 - Playwright
@@ -22,6 +35,10 @@ Current test coverage includes:
 - Node.js
 - Visual Studio Code
 - GitHub
+- Microsoft Copilot
+- Microsoft Word
+- CSV test execution data
+- TXT error logs
 
 ## Skills Demonstrated
 
@@ -30,5 +47,11 @@ Current test coverage includes:
 - Element identification and interaction
 - Test assertions and validation
 - Test execution and result analysis
+- AI-assisted QA reporting
+- Prompt engineering
+- Error log analysis
+- Technical documentation
+- QA process optimization
+- Knowledge sharing and workflow standardization
 
 Additional automation and AI-assisted testing projects will be added as they are completed.
